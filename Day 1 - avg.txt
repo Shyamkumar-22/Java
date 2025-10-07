@@ -1,0 +1,20 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner Scambu = new Scanner(System.in);
+System.out.println("Enter your Name: ");
+String Name = Scambu.nextLine();
+System.out.println("Enter your Department: ");
+String Dept = Scambu.nextLine();
+System.out.println("Enter your mark2: ");
+int M2 = Scambu.nextInt();
+System.out.println("Enter your mark3: ");
+int M3 = Scambu.nextInt();
+System.out.println("Enter your mark4: ");
+int M4 = Scambu.nextInt();
+System.out.println("Enter your mark1: ");
+int M1 = Scambu.nextInt();
+int Avg = (M1 + M2 + M3 + M4) / 4;
+System.out.println(Name + " of Department" + Dept + " Average Mark is: " + Avg);
+}
+}

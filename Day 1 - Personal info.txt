@@ -1,0 +1,18 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner Scambu = new Scanner(System.in);
+System.out.println("Enter your Name: ");
+String Name = Scambu.nextLine();
+System.out.println("Enter your DOB: ");
+String Dob = Scambu.nextLine();
+System.out.println("Enter your Address: ");
+String Address = Scambu.nextLine();
+System.out.println("Enter your Phone No: ");
+Long Phn = Scambu.nextLong();
+System.out.println(Name);
+System.out.println(Dob);
+System.out.println(Address);
+System.out.println(Phn);
+}
+}

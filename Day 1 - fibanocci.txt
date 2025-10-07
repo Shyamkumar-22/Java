@@ -1,0 +1,13 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner Number = new Scanner(System.in);
+        System.out.println("Enter the number: ");
+        int No = Number.nextInt();
+        int Fibanocci_sum = 0;
+        for (int i = 0; i <= No; i++){
+            Fibanocci_sum = Fibanocci_sum+i;
+        }
+        System.out.print(Fibanocci_sum);
+    }
+}
